@@ -1,0 +1,38 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+
+@await Component.InvokeAsync("_DashboardHeadComponentPartial")
+
+<body class="sidebar-dark">
+    <div class="container-scroller">
+        @await Component.InvokeAsync("_DashBoardNavbarComponentPartial")
+
+        <div class="container-fluid page-body-wrapper">
+           
+
+            @await Component.InvokeAsync("_DashboardSidebarComponentPartial")
+
+            <div class="main-panel">
+                <div class="content-wrapper">
+                </div>
+              
+            </div>
+        </div>
+    </div>
+
+    <script src="~/melody/vendors/js/vendor.bundle.base.js"></script>
+    <script src="~/melody/vendors/js/vendor.bundle.addons.js"></script>
+
+    <script src="~/melody/js/off-canvas.js"></script>
+    <script src="~/melody/js/hoverable-collapse.js"></script>
+    <script src="~/melody/js/misc.js"></script>
+    <script src="~/melody/js/settings.js"></script>
+    <script src="~/melody/js/todolist.js"></script>
+
+</body>
+</html>
+
